@@ -1,6 +1,6 @@
 # First Git exercise
 
-[![Console smoke test](https://github.com/Yeswant0106/FSAD-Skill-1/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/Yeswant0106/FSAD-Skill-1/actions/workflows/ci.yml)
+[![Console smoke test](https://github.com/Yeswant0106/java-git-basics/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/Yeswant0106/java-git-basics/actions/workflows/ci.yml)
 
 A small Java console program for practicing Git changes.
 
